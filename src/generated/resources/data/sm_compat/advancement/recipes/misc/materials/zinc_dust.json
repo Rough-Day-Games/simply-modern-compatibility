@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "sm_compat:materials/zinc_dust"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "sphalerite_pellet": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tfcorewashing:pellet_sphalerite"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "sphalerite_pellet"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "sm_compat:materials/zinc_dust"
+    ]
+  }
+}

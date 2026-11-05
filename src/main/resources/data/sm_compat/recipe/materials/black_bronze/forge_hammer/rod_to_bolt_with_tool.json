@@ -1,0 +1,11 @@
+{
+  "type": "modern_industrialization:forge_hammer",
+  "damage": 20,
+  "ingredient": {
+    "tag": "c:rods/black_bronze"
+  },
+  "result": {
+    "count": 2,
+    "id": "sm_compat:black_bronze_bolt"
+  }
+}

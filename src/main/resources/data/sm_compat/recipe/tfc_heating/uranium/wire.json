@@ -1,0 +1,11 @@
+{
+  "type": "tfc:heating",
+  "ingredient": {
+    "tag": "c:wires/uranium"
+  },
+  "result_fluid": {
+    "id": "sm_compat:metal/uranium",
+    "amount": 25
+  },
+  "temperature": 1250
+}

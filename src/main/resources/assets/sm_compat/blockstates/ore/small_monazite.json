@@ -1,0 +1,22 @@
+{
+  "__comment__": "This file was automatically created by mcresources",
+  "variants": {
+    "": [
+      {
+        "model": "sm_compat:block/groundcover/monazite",
+        "y": 90
+      },
+      {
+        "model": "sm_compat:block/groundcover/monazite"
+      },
+      {
+        "model": "sm_compat:block/groundcover/monazite",
+        "y": 180
+      },
+      {
+        "model": "sm_compat:block/groundcover/monazite",
+        "y": 270
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "sm_compat:item/rocky_chunks/wolframite"
+  }
+}

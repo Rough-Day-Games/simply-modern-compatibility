@@ -1,0 +1,25 @@
+{
+  "type": "tfc:advanced_shapeless_crafting",
+  "primary_ingredient": {
+    "tag": "c:tools/hammer"
+  },
+  "remainder": {
+    "modifiers": [
+      {
+        "type": "tfc:damage_crafting_remainder"
+      }
+    ]
+  },
+  "ingredients": [
+    {
+      "item": "sm_compat:ore/small_stibnite"
+    },
+    {
+      "tag": "c:tools/hammer"
+    }
+  ],
+  "result": {
+    "id": "sm_compat:rocky_chunks/stibnite",
+    "count": 2
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "sm_compat",
+  "ingredients": [
+    {
+      "tag": "sm_compat:briquet/copper_bearing"
+    },
+    {
+      "tag": "sm_compat:powder/copper_bearing"
+    },
+    {
+      "tag": "sm_compat:powder/copper_bearing"
+    },
+    {
+      "item": "tfcorewashing:cassiterite_powder"
+    },
+    {
+      "item": "tfcorewashing:cassiterite_powder"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "modern_industrialization:bronze_dust"
+  }
+}

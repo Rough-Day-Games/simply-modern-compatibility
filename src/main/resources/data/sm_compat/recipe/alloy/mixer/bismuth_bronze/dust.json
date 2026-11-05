@@ -1,0 +1,25 @@
+{
+  "type": "modern_industrialization:mixer",
+  "duration": 100,
+  "eu": 2,
+  "item_inputs": [
+    {
+      "amount": 1,
+      "tag": "c:dusts/zinc"
+    },
+    {
+      "amount": 1,
+      "tag": "c:dusts/bismuth"
+    },
+    {
+      "amount": 3,
+      "tag": "c:dusts/copper"
+    }
+  ],
+  "item_outputs": [
+    {
+      "amount": 5,
+      "item": "sm_compat:bismuth_bronze_dust"
+    }
+  ]
+}

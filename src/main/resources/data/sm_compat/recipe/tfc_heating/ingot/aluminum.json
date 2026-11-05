@@ -1,0 +1,13 @@
+{
+  "type": "tfc:heating",
+  "ingredient": [
+    {
+      "item": "modern_industrialization:aluminum_ingot"
+    }
+  ],
+  "result_fluid": {
+    "id": "sm_compat:metal/aluminum",
+    "amount": 100
+  },
+  "temperature": 650
+}

@@ -1,0 +1,11 @@
+{
+  "type": "tfc:heating",
+  "ingredient": {
+    "tag": "c:wires/lead"
+  },
+  "result_fluid": {
+    "id": "sm_compat:metal/lead",
+    "amount": 25
+  },
+  "temperature": 500
+}

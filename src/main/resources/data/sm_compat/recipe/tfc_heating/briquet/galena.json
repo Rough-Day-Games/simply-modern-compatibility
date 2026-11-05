@@ -1,0 +1,13 @@
+{
+  "type": "tfc:heating",
+  "ingredient": [
+    {
+      "item": "tfcorewashing:briquet_galena"
+    }
+  ],
+  "result_fluid": {
+    "id": "sm_compat:metal/lead",
+    "amount": 80
+  },
+  "temperature": 500
+}

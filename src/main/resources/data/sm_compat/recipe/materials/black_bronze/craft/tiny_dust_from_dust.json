@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:dusts/black_bronze"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "sm_compat:black_bronze_tiny_dust"
+  }
+}

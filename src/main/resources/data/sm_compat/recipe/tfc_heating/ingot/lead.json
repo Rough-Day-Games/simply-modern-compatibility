@@ -1,0 +1,13 @@
+{
+  "type": "tfc:heating",
+  "ingredient": [
+    {
+      "item": "modern_industrialization:lead_ingot"
+    }
+  ],
+  "result_fluid": {
+    "id": "sm_compat:metal/lead",
+    "amount": 100
+  },
+  "temperature": 500
+}

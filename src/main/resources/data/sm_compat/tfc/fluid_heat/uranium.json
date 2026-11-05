@@ -1,0 +1,5 @@
+{
+  "fluid": "sm_compat:metal/uranium",
+  "melt_temperature": 1250.0,
+  "specific_heat_capacity": 0.025
+}

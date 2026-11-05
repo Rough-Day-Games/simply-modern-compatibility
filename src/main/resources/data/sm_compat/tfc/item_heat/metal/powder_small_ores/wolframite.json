@@ -1,0 +1,11 @@
+{
+  "ingredient": [
+    {
+      "item": "sm_compat:powder/wolframite"
+    },
+    {
+      "item": "sm_compat:ore/small_wolframite"
+    }
+  ],
+  "heat_capacity": 0.757
+}

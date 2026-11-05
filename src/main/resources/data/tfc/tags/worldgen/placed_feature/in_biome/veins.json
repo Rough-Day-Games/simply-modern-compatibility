@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "sm_compat:vein/stibnite",
+    "sm_compat:vein/bauxite",
+    "sm_compat:vein/bauxite_deep",
+    "sm_compat:vein/galena",
+    "sm_compat:vein/monazite",
+    "sm_compat:vein/wolframite",
+    "sm_compat:vein/wolframite_deep",
+    "sm_compat:vein/pitchblende",
+    "sm_compat:vein/pitchblende_deep"
+  ]
+}

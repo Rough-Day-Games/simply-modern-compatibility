@@ -1,0 +1,10 @@
+{
+  "type": "modern_industrialization:forge_hammer",
+  "ingredient": {
+    "tag": "c:ingots/bismuth_bronze"
+  },
+  "result": {
+    "count": 1,
+    "id": "sm_compat:bismuth_bronze_dust"
+  }
+}

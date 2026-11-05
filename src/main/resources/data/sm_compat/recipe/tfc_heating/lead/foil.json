@@ -1,0 +1,11 @@
+{
+  "type": "tfc:heating",
+  "ingredient": {
+    "tag": "c:foils/lead"
+  },
+  "result_fluid": {
+    "id": "sm_compat:metal/lead",
+    "amount": 100
+  },
+  "temperature": 500
+}

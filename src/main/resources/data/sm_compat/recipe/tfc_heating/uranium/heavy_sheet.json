@@ -1,0 +1,11 @@
+{
+  "type": "tfc:heating",
+  "ingredient": {
+    "tag": "c:heavy_sheets/uranium"
+  },
+  "result_fluid": {
+    "id": "sm_compat:metal/uranium",
+    "amount": 600
+  },
+  "temperature": 1250
+}

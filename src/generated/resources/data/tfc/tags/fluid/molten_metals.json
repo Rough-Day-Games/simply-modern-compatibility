@@ -1,0 +1,9 @@
+{
+  "values": [
+    "sm_compat:metal/antimony",
+    "sm_compat:metal/aluminum",
+    "sm_compat:metal/lead",
+    "sm_compat:metal/tungsten",
+    "sm_compat:metal/uranium"
+  ]
+}

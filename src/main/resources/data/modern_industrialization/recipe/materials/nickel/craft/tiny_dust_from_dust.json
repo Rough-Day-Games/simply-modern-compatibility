@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:dusts/nickel"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "modern_industrialization:nickel_tiny_dust"
+  }
+}

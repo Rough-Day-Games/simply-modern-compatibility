@@ -1,0 +1,6 @@
+{
+  "ingredient": {
+    "item": "sm_compat:rocky_chunks/wolframite"
+  },
+  "loot_table": "sm_compat:deposit/rocky_chunks/wolframite"
+}

@@ -1,0 +1,25 @@
+{
+  "values": [
+    "sm_compat:ore/poor_pitchblende/granite",
+    "sm_compat:ore/poor_pitchblende/diorite",
+    "sm_compat:ore/poor_pitchblende/gabbro",
+    "sm_compat:ore/poor_pitchblende/shale",
+    "sm_compat:ore/poor_pitchblende/claystone",
+    "sm_compat:ore/poor_pitchblende/limestone",
+    "sm_compat:ore/poor_pitchblende/conglomerate",
+    "sm_compat:ore/poor_pitchblende/dolomite",
+    "sm_compat:ore/poor_pitchblende/chert",
+    "sm_compat:ore/poor_pitchblende/chalk",
+    "sm_compat:ore/poor_pitchblende/tuff",
+    "sm_compat:ore/poor_pitchblende/rhyolite",
+    "sm_compat:ore/poor_pitchblende/basalt",
+    "sm_compat:ore/poor_pitchblende/andesite",
+    "sm_compat:ore/poor_pitchblende/dacite",
+    "sm_compat:ore/poor_pitchblende/quartzite",
+    "sm_compat:ore/poor_pitchblende/slate",
+    "sm_compat:ore/poor_pitchblende/phyllite",
+    "sm_compat:ore/poor_pitchblende/schist",
+    "sm_compat:ore/poor_pitchblende/gneiss",
+    "sm_compat:ore/poor_pitchblende/marble"
+  ]
+}

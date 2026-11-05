@@ -1,0 +1,11 @@
+{
+  "type": "tfc:heating",
+  "ingredient": {
+    "tag": "c:ores/clean_dusts/lead"
+  },
+  "result_fluid": {
+    "id": "sm_compat:metal/lead",
+    "amount": 5
+  },
+  "temperature": 500
+}

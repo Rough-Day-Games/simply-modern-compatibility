@@ -1,0 +1,19 @@
+{
+  "type": "tfc:heating",
+  "ingredient": [
+    {
+      "tag": "c:nails/lead"
+    },
+    {
+      "tag": "c:rivets/lead"
+    },
+    {
+      "tag": "c:screws/lead"
+    }
+  ],
+  "result_fluid": {
+    "id": "sm_compat:metal/lead",
+    "amount": 5
+  },
+  "temperature": 500
+}

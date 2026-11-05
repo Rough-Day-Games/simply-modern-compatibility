@@ -1,0 +1,11 @@
+{
+  "type": "tfc:heating",
+  "ingredient": {
+    "tag": "c:rings/lead"
+  },
+  "result_fluid": {
+    "id": "sm_compat:metal/lead",
+    "amount": 12
+  },
+  "temperature": 500
+}

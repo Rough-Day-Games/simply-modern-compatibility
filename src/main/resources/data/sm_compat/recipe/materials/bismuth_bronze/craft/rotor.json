@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "sm_compat:bismuth_bronze_blade"
+    },
+    "R": {
+      "item": "sm_compat:bismuth_bronze_ring"
+    },
+    "b": {
+      "item": "sm_compat:bismuth_bronze_bolt"
+    }
+  },
+  "pattern": [
+    "bBb",
+    "BRB",
+    "bBb"
+  ],
+  "result": {
+    "count": 1,
+    "id": "sm_compat:bismuth_bronze_rotor"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "ingredient": [
+    {
+      "item": "sm_compat:powder/stibnite"
+    },
+    {
+      "item": "sm_compat:ore/small_stibnite"
+    }
+  ],
+  "heat_capacity": 0.757
+}

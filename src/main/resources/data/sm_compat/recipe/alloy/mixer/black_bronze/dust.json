@@ -1,0 +1,25 @@
+{
+  "type": "modern_industrialization:mixer",
+  "duration": 100,
+  "eu": 2,
+  "item_inputs": [
+    {
+      "amount": 1,
+      "tag": "c:dusts/gold"
+    },
+    {
+      "amount": 1,
+      "tag": "c:dusts/silver"
+    },
+    {
+      "amount": 2,
+      "tag": "c:dusts/copper"
+    }
+  ],
+  "item_outputs": [
+    {
+      "amount": 4,
+      "item": "sm_compat:black_bronze_dust"
+    }
+  ]
+}

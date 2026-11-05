@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "tag": "c:gears/bismuth_bronze"
+    },
+    "R": {
+      "tag": "c:rods/bismuth_bronze"
+    },
+    "b": {
+      "item": "sm_compat:bismuth_bronze_bolt"
+    },
+    "c": {
+      "item": "sm_compat:bismuth_bronze_curved_plate"
+    },
+    "p": {
+      "tag": "c:sheets/bismuth_bronze"
+    }
+  },
+  "pattern": [
+    "bcp",
+    "GRc",
+    "bGb"
+  ],
+  "result": {
+    "count": 1,
+    "id": "sm_compat:bismuth_bronze_drill_head"
+  }
+}

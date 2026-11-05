@@ -1,0 +1,6 @@
+{
+  "ingredient": {
+    "item": "sm_compat:dirty_dust/stibnite"
+  },
+  "loot_table": "sm_compat:deposit/dirty_dust/stibnite"
+}

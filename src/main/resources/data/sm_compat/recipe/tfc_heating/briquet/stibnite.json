@@ -1,0 +1,11 @@
+{
+  "type": "tfc:heating",
+  "ingredient": {
+    "item": "sm_compat:briquet/stibnite"
+  },
+  "result_fluid": {
+    "amount": 80,
+    "id": "sm_compat:metal/antimony"
+  },
+  "temperature": 630.0
+}

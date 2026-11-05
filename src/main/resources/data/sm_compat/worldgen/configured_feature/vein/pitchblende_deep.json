@@ -1,0 +1,81 @@
+{
+  "type": "tfc:cluster_vein",
+  "config": {
+    "rarity": 25,
+    "density": 0.45,
+    "min_y": -50,
+    "max_y": 0,
+    "size": 35,
+    "random_name": "pitchblende_deep",
+    "blocks": [
+      {
+        "replace": [
+          "tfc:rock/raw/diorite"
+        ],
+        "with": [
+          {
+            "weight": 15,
+            "block": "sm_compat:ore/poor_pitchblende/diorite"
+          },
+          {
+            "weight": 65,
+            "block": "sm_compat:ore/normal_pitchblende/diorite"
+          },
+          {
+            "weight": 20,
+            "block": "sm_compat:ore/rich_pitchblende/diorite"
+          }
+        ]
+      },
+      {
+        "replace": [
+          "tfc:rock/raw/granite"
+        ],
+        "with": [
+          {
+            "weight": 15,
+            "block": "sm_compat:ore/poor_pitchblende/granite"
+          },
+          {
+            "weight": 65,
+            "block": "sm_compat:ore/normal_pitchblende/granite"
+          },
+          {
+            "weight": 20,
+            "block": "sm_compat:ore/rich_pitchblende/granite"
+          }
+        ]
+      },
+      {
+        "replace": [
+          "tfc:rock/raw/gabbro"
+        ],
+        "with": [
+          {
+            "weight": 15,
+            "block": "sm_compat:ore/poor_pitchblende/gabbro"
+          },
+          {
+            "weight": 65,
+            "block": "sm_compat:ore/normal_pitchblende/gabbro"
+          },
+          {
+            "weight": 20,
+            "block": "sm_compat:ore/rich_pitchblende/gabbro"
+          }
+        ]
+      }
+    ],
+    "indicator": {
+      "rarity": 1,
+      "depth": 10,
+      "underground_rarity": 10,
+      "underground_count": 8,
+      "blocks": [
+        {
+          "block": "sm_compat:ore/small_pitchblende"
+        }
+      ]
+    }
+  }
+}

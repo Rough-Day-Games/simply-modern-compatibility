@@ -1,0 +1,11 @@
+{
+  "type": "tfc:heating",
+  "ingredient": {
+    "tag": "c:double_sheets/lead"
+  },
+  "result_fluid": {
+    "id": "sm_compat:metal/lead",
+    "amount": 400
+  },
+  "temperature": 500.0
+}

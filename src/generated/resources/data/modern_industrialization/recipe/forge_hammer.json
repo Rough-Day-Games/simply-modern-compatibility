@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "modern_industrialization",
+  "key": {
+    "S": {
+      "item": "tfc:metal/sheet/wrought_iron"
+    },
+    "W": {
+      "item": "tfc:metal/ingot/wrought_iron"
+    }
+  },
+  "pattern": [
+    "SSS",
+    " W ",
+    "WWW"
+  ],
+  "result": {
+    "count": 1,
+    "id": "modern_industrialization:forge_hammer"
+  }
+}

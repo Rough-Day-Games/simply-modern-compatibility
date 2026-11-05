@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "sm_compat",
+  "ingredients": [
+    {
+      "item": "tfcorewashing:briquet_sphalerite"
+    },
+    {
+      "item": "tfcorewashing:pellet_sphalerite"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "sm_compat:zinc_dust"
+  }
+}

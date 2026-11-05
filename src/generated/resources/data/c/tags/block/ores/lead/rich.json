@@ -1,0 +1,25 @@
+{
+  "values": [
+    "sm_compat:ore/rich_galena/granite",
+    "sm_compat:ore/rich_galena/diorite",
+    "sm_compat:ore/rich_galena/gabbro",
+    "sm_compat:ore/rich_galena/shale",
+    "sm_compat:ore/rich_galena/claystone",
+    "sm_compat:ore/rich_galena/limestone",
+    "sm_compat:ore/rich_galena/conglomerate",
+    "sm_compat:ore/rich_galena/dolomite",
+    "sm_compat:ore/rich_galena/chert",
+    "sm_compat:ore/rich_galena/chalk",
+    "sm_compat:ore/rich_galena/tuff",
+    "sm_compat:ore/rich_galena/rhyolite",
+    "sm_compat:ore/rich_galena/basalt",
+    "sm_compat:ore/rich_galena/andesite",
+    "sm_compat:ore/rich_galena/dacite",
+    "sm_compat:ore/rich_galena/quartzite",
+    "sm_compat:ore/rich_galena/slate",
+    "sm_compat:ore/rich_galena/phyllite",
+    "sm_compat:ore/rich_galena/schist",
+    "sm_compat:ore/rich_galena/gneiss",
+    "sm_compat:ore/rich_galena/marble"
+  ]
+}

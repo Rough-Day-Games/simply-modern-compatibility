@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "modern_industrialization:forge_hammer"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "wrought_iron_ingot": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tfc:metal/ingot/wrought_iron"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "wrought_iron_ingot"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "modern_industrialization:forge_hammer"
+    ]
+  }
+}

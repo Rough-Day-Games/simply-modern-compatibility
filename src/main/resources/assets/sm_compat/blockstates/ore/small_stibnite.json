@@ -1,0 +1,22 @@
+{
+  "__comment__": "This file was automatically created by mcresources",
+  "variants": {
+    "": [
+      {
+        "model": "sm_compat:block/groundcover/stibnite",
+        "y": 90
+      },
+      {
+        "model": "sm_compat:block/groundcover/stibnite"
+      },
+      {
+        "model": "sm_compat:block/groundcover/stibnite",
+        "y": 180
+      },
+      {
+        "model": "sm_compat:block/groundcover/stibnite",
+        "y": 270
+      }
+    ]
+  }
+}

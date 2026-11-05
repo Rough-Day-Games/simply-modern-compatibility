@@ -1,0 +1,10 @@
+{
+  "type": "tfc:quern",
+  "ingredient": {
+    "item": "sm_compat:chunks/stibnite"
+  },
+  "result": {
+    "id": "sm_compat:dirty_dust/stibnite",
+    "count": 1
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "modern_industrialization",
+  "key": {
+    "B": {
+      "item": "minecraft:bucket"
+    },
+    "C": {
+      "item": "modern_industrialization:copper_drill_head"
+    },
+    "D": {
+      "tag": "c:gems/diamond"
+    },
+    "F": {
+      "item": "tfc:firebox"
+    },
+    "S": {
+      "item": "tfc:metal/double_sheet/wrought_iron"
+    }
+  },
+  "pattern": [
+    "FDD",
+    "SCD",
+    "BSF"
+  ],
+  "result": {
+    "count": 1,
+    "id": "modern_industrialization:steam_mining_drill"
+  }
+}

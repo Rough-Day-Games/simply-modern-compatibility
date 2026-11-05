@@ -1,0 +1,11 @@
+{
+  "type": "tfc:heating",
+  "ingredient": {
+    "tag": "c:rings/uranium"
+  },
+  "result_fluid": {
+    "id": "sm_compat:metal/uranium",
+    "amount": 12
+  },
+  "temperature": 1250
+}

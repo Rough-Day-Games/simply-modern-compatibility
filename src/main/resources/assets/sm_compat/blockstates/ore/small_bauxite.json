@@ -1,0 +1,22 @@
+{
+  "__comment__": "This file was automatically created by mcresources",
+  "variants": {
+    "": [
+      {
+        "model": "sm_compat:block/groundcover/bauxite",
+        "y": 90
+      },
+      {
+        "model": "sm_compat:block/groundcover/bauxite"
+      },
+      {
+        "model": "sm_compat:block/groundcover/bauxite",
+        "y": 180
+      },
+      {
+        "model": "sm_compat:block/groundcover/bauxite",
+        "y": 270
+      }
+    ]
+  }
+}

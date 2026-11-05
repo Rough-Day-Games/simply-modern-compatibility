@@ -1,0 +1,19 @@
+{
+  "values": [
+    "sm_compat:ore/poor_wolframite",
+    "sm_compat:ore/normal_wolframite",
+    "sm_compat:ore/rich_wolframite",
+    "sm_compat:ore/poor_stibnite",
+    "sm_compat:ore/normal_stibnite",
+    "sm_compat:ore/rich_stibnite",
+    "sm_compat:ore/poor_bauxite",
+    "sm_compat:ore/normal_bauxite",
+    "sm_compat:ore/rich_bauxite",
+    "sm_compat:ore/poor_galena",
+    "sm_compat:ore/normal_galena",
+    "sm_compat:ore/rich_galena",
+    "sm_compat:ore/poor_pitchblende",
+    "sm_compat:ore/normal_pitchblende",
+    "sm_compat:ore/rich_pitchblende"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "ingredient": {
+    "item": "sm_compat:dirty_dust/wolframite"
+  },
+  "loot_table": "sm_compat:deposit/dirty_dust/wolframite"
+}

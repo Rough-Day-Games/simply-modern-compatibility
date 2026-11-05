@@ -1,0 +1,65 @@
+{
+  "type": "modern_industrialization:quarry",
+  "eu": 12,
+  "duration": 600,
+  "item_inputs": {
+    "item": "modern_industrialization:steel_drill",
+    "amount": 1,
+    "probability": 0.04
+  },
+  "item_outputs": [
+    {
+      "item": "sm_compat:ore/rich_stibnite",
+      "amount": 1,
+      "probability": 0.2
+    },
+    {
+      "item": "tfc:ore/diamond",
+      "amount": 1,
+      "probability": 0.12
+    },
+    {
+      "item": "tfc:ore/lapis_lazuli",
+      "amount": 1,
+      "probability": 0.1
+    },
+    {
+      "item": "sm_compat:ore/rich_galena",
+      "amount": 1,
+      "probability": 0.25
+    },
+    {
+      "item": "tfc:ore/rich_garnierite",
+      "amount": 1,
+      "probability": 0.18
+    },
+    {
+      "item": "sm_compat:ore/rich_bauxite",
+      "amount": 1,
+      "probability": 0.4
+    },
+    {
+      "item": "tfc:ore/halite",
+      "amount": 1,
+      "probability": 0.12
+    },
+    {
+      "item": "tfc:ore/emerald",
+      "amount": 1,
+      "probability": 0.1
+    },
+    {
+      "item": "modern_industrialization:quartz_ore",
+      "amount": 1,
+      "probability": 0.2
+    },
+    {
+      "neoforge:conditions": [
+        { "type": "neoforge:mod_loaded", "modid": "powah" }
+      ],
+      "item": "powah:uraninite_ore",
+      "amount": 1,
+      "probability": 0.08
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "type": "tfc:cluster_vein",
+  "config": {
+    "rarity": 50,
+    "density": 0.35,
+    "min_y": 25,
+    "max_y": 90,
+    "size": 20,
+    "random_name": "wolframite",
+    "blocks": [
+      {
+        "replace": [
+          "tfc:rock/raw/rhyolite"
+        ],
+        "with": [
+          {
+            "weight": 55,
+            "block": "sm_compat:ore/poor_wolframite/rhyolite"
+          },
+          {
+            "weight": 35,
+            "block": "sm_compat:ore/normal_wolframite/rhyolite"
+          },
+          {
+            "weight": 10,
+            "block": "sm_compat:ore/rich_wolframite/rhyolite"
+          }
+        ]
+      },
+      {
+        "replace": [
+          "tfc:rock/raw/granite"
+        ],
+        "with": [
+          {
+            "weight": 25,
+            "block": "sm_compat:ore/poor_wolframite/granite"
+          },
+          {
+            "weight": 45,
+            "block": "sm_compat:ore/normal_wolframite/granite"
+          },
+          {
+            "weight": 30,
+            "block": "sm_compat:ore/rich_wolframite/granite"
+          }
+        ]
+      }
+    ],
+    "indicator": {
+      "rarity": 20,
+      "depth": 25,
+      "underground_rarity": 1,
+      "underground_count": 0,
+      "blocks": [
+        {
+          "block": "sm_compat:ore/small_wolframite"
+        }
+      ]
+    }
+  }
+}

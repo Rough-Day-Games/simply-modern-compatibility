@@ -1,0 +1,11 @@
+{
+  "type": "tfc:heating",
+  "ingredient": {
+    "tag": "c:nuggets/aluminum"
+  },
+  "result_fluid": {
+    "id": "sm_compat:metal/aluminum",
+    "amount": 10
+  },
+  "temperature": 650
+}

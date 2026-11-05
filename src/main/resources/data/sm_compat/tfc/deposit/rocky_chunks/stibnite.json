@@ -1,0 +1,6 @@
+{
+  "ingredient": {
+    "item": "sm_compat:rocky_chunks/stibnite"
+  },
+  "loot_table": "sm_compat:deposit/rocky_chunks/stibnite"
+}

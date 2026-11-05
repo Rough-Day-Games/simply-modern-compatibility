@@ -1,0 +1,25 @@
+{
+  "values": [
+    "sm_compat:ore/monazite/granite",
+    "sm_compat:ore/monazite/diorite",
+    "sm_compat:ore/monazite/gabbro",
+    "sm_compat:ore/monazite/shale",
+    "sm_compat:ore/monazite/claystone",
+    "sm_compat:ore/monazite/limestone",
+    "sm_compat:ore/monazite/conglomerate",
+    "sm_compat:ore/monazite/dolomite",
+    "sm_compat:ore/monazite/chert",
+    "sm_compat:ore/monazite/chalk",
+    "sm_compat:ore/monazite/tuff",
+    "sm_compat:ore/monazite/rhyolite",
+    "sm_compat:ore/monazite/basalt",
+    "sm_compat:ore/monazite/andesite",
+    "sm_compat:ore/monazite/dacite",
+    "sm_compat:ore/monazite/quartzite",
+    "sm_compat:ore/monazite/slate",
+    "sm_compat:ore/monazite/phyllite",
+    "sm_compat:ore/monazite/schist",
+    "sm_compat:ore/monazite/gneiss",
+    "sm_compat:ore/monazite/marble"
+  ]
+}

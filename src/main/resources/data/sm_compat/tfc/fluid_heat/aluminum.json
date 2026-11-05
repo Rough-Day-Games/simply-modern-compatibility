@@ -1,0 +1,5 @@
+{
+  "fluid": "sm_compat:metal/aluminum",
+  "melt_temperature": 650.0,
+  "specific_heat_capacity": 0.0042857146
+}

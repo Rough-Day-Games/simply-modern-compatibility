@@ -1,0 +1,32 @@
+{
+  "type": "modern_industrialization:quarry",
+  "eu": 32,
+  "duration": 600,
+  "item_inputs": {
+    "item": "modern_industrialization:stainless_steel_drill",
+    "amount": 1,
+    "probability": 0.04
+  },
+  "item_outputs": [
+    {
+      "item": "modern_industrialization:titanium_ore",
+      "amount": 1,
+      "probability": 0.15
+    },
+    {
+      "item": "sm_compat:ore/rich_wolframite",
+      "amount": 1,
+      "probability": 0.2
+    },
+    {
+      "item": "sm_compat:ore/monazite",
+      "amount": 1,
+      "probability": 0.25
+    },
+    {
+      "item": "modern_industrialization:platinum_ore",
+      "amount": 1,
+      "probability": 0.12
+    }
+  ]
+}

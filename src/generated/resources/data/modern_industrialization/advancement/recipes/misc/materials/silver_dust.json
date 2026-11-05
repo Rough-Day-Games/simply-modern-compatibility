@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "modern_industrialization:materials/silver_dust"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "silver_pellet": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tfcorewashing:pellet_silver"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "silver_pellet"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "modern_industrialization:materials/silver_dust"
+    ]
+  }
+}

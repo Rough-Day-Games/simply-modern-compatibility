@@ -1,0 +1,11 @@
+{
+  "type": "tfc:heating",
+  "ingredient": {
+    "item": "modern_industrialization:tungsten_ingot"
+  },
+  "result_fluid": {
+    "amount": 100,
+    "id": "sm_compat:metal/tungsten"
+  },
+  "temperature": 1540.0
+}

@@ -1,0 +1,11 @@
+{
+  "type": "modern_industrialization:forge_hammer",
+  "damage": 100,
+  "ingredient": {
+    "item": "tfc:metal/double_ingot/bismuth_bronze"
+  },
+  "result": {
+    "count": 8,
+    "id": "sm_compat:bismuth_bronze_bolt"
+  }
+}

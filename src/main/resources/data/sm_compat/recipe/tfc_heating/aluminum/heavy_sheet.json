@@ -1,0 +1,11 @@
+{
+  "type": "tfc:heating",
+  "ingredient": {
+    "tag": "c:heavy_sheets/aluminum"
+  },
+  "result_fluid": {
+    "id": "sm_compat:metal/aluminum",
+    "amount": 600
+  },
+  "temperature": 650
+}

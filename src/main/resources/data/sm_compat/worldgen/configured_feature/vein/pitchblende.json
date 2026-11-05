@@ -1,0 +1,138 @@
+{
+  "type": "tfc:cluster_vein",
+  "config": {
+    "rarity": 50,
+    "density": 0.25,
+    "min_y": 30,
+    "max_y": 95,
+    "size": 20,
+    "random_name": "pitchblende",
+    "blocks": [
+      {
+        "replace": [
+          "tfc:rock/raw/limestone"
+        ],
+        "with": [
+          {
+            "weight": 70,
+            "block": "sm_compat:ore/poor_pitchblende/limestone"
+          },
+          {
+            "weight": 20,
+            "block": "sm_compat:ore/normal_pitchblende/limestone"
+          },
+          {
+            "weight": 10,
+            "block": "sm_compat:ore/rich_pitchblende/limestone"
+          }
+        ]
+      },
+      {
+        "replace": [
+          "tfc:rock/raw/shale"
+        ],
+        "with": [
+          {
+            "weight": 70,
+            "block": "sm_compat:ore/poor_pitchblende/shale"
+          },
+          {
+            "weight": 20,
+            "block": "sm_compat:ore/normal_pitchblende/shale"
+          },
+          {
+            "weight": 10,
+            "block": "sm_compat:ore/rich_pitchblende/shale"
+          }
+        ]
+      },
+      {
+        "replace": [
+          "tfc:rock/raw/rhyolite"
+        ],
+        "with": [
+          {
+            "weight": 70,
+            "block": "sm_compat:ore/poor_pitchblende/rhyolite"
+          },
+          {
+            "weight": 20,
+            "block": "sm_compat:ore/normal_pitchblende/rhyolite"
+          },
+          {
+            "weight": 10,
+            "block": "sm_compat:ore/rich_pitchblende/rhyolite"
+          }
+        ]
+      },
+      {
+        "replace": [
+          "tfc:rock/raw/basalt"
+        ],
+        "with": [
+          {
+            "weight": 70,
+            "block": "sm_compat:ore/poor_pitchblende/basalt"
+          },
+          {
+            "weight": 20,
+            "block": "sm_compat:ore/normal_pitchblende/basalt"
+          },
+          {
+            "weight": 10,
+            "block": "sm_compat:ore/rich_pitchblende/basalt"
+          }
+        ]
+      },
+      {
+        "replace": [
+          "tfc:rock/raw/andesite"
+        ],
+        "with": [
+          {
+            "weight": 70,
+            "block": "sm_compat:ore/poor_pitchblende/andesite"
+          },
+          {
+            "weight": 20,
+            "block": "sm_compat:ore/normal_pitchblende/andesite"
+          },
+          {
+            "weight": 10,
+            "block": "sm_compat:ore/rich_pitchblende/andesite"
+          }
+        ]
+      },
+      {
+        "replace": [
+          "tfc:rock/raw/dacite"
+        ],
+        "with": [
+          {
+            "weight": 70,
+            "block": "sm_compat:ore/poor_pitchblende/dacite"
+          },
+          {
+            "weight": 20,
+            "block": "sm_compat:ore/normal_pitchblende/dacite"
+          },
+          {
+            "weight": 10,
+            "block": "sm_compat:ore/rich_pitchblende/dacite"
+          }
+        ]
+      }
+    ],
+    "indicator": {
+      "rarity": 45,
+      "depth": 10,
+      "underground_rarity": 1,
+      "underground_count": 0,
+      "blocks": [
+        {
+          "block": "sm_compat:ore/small_pitchblende"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "modern_industrialization:unpacker",
+  "duration": 100,
+  "eu": 2,
+  "item_inputs": [
+    {
+      "amount": 1,
+      "tag": "c:dusts/bismuth_bronze"
+    }
+  ],
+  "item_outputs": [
+    {
+      "amount": 4,
+      "item": "sm_compat:bismuth_bronze_tiny_dust"
+    }
+  ]
+}

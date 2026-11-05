@@ -1,0 +1,19 @@
+{
+  "type": "tfc:heating",
+  "ingredient": [
+    {
+      "tag": "c:nails/aluminum"
+    },
+    {
+      "tag": "c:rivets/aluminum"
+    },
+    {
+      "tag": "c:screws/aluminum"
+    }
+  ],
+  "result_fluid": {
+    "id": "sm_compat:metal/aluminum",
+    "amount": 5
+  },
+  "temperature": 650
+}

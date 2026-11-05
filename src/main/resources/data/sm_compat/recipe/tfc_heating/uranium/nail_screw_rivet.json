@@ -1,0 +1,19 @@
+{
+  "type": "tfc:heating",
+  "ingredient": [
+    {
+      "tag": "c:nails/uranium"
+    },
+    {
+      "tag": "c:rivets/uranium"
+    },
+    {
+      "tag": "c:screws/uranium"
+    }
+  ],
+  "result_fluid": {
+    "id": "sm_compat:metal/uranium",
+    "amount": 5
+  },
+  "temperature": 1250
+}

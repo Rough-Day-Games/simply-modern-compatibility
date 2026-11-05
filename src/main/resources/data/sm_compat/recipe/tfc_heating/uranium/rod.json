@@ -1,0 +1,11 @@
+{
+  "type": "tfc:heating",
+  "ingredient": {
+    "tag": "c:rods/uranium"
+  },
+  "result_fluid": {
+    "id": "sm_compat:metal/uranium",
+    "amount": 50
+  },
+  "temperature": 1250
+}

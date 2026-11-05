@@ -1,0 +1,22 @@
+{
+  "__comment__": "This file was automatically created by mcresources",
+  "variants": {
+    "": [
+      {
+        "model": "sm_compat:block/groundcover/wolframite",
+        "y": 90
+      },
+      {
+        "model": "sm_compat:block/groundcover/wolframite"
+      },
+      {
+        "model": "sm_compat:block/groundcover/wolframite",
+        "y": 180
+      },
+      {
+        "model": "sm_compat:block/groundcover/wolframite",
+        "y": 270
+      }
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "type": "modern_industrialization:quarry",
+  "eu": 4,
+  "duration": 600,
+  "item_inputs": {
+    "tag": "sm_compat:any_bronze_drills",
+    "amount": 1,
+    "probability": 0.04
+  },
+  "item_outputs": [
+    {
+      "item": "tfc:ore/rich_limonite",
+      "amount": 1,
+      "probability": 0.4
+    },
+    {
+      "item": "tfc:ore/bituminous_coal",
+      "amount": 1,
+      "probability": 0.4
+    },
+    {
+      "item": "tfc:ore/lignite",
+      "amount": 1,
+      "probability": 0.24
+    },
+    {
+      "item": "tfc:ore/rich_native_copper",
+      "amount": 1,
+      "probability": 0.2
+    },
+    {
+      "item": "tfc:ore/rich_cassiterite",
+      "amount": 1,
+      "probability": 0.3
+    },
+    {
+      "item": "tfc:ore/rich_native_gold",
+      "amount": 1,
+      "probability": 0.15
+    },
+    {
+      "item": "tfc:ore/cinnabar",
+      "amount": 1,
+      "probability": 0.2
+    },
+    {
+      "item": "tfc:ore/rich_sphalerite",
+      "amount": 1,
+      "probability": 0.08
+    },
+    {
+      "neoforge:conditions": [
+        { "type": "neoforge:mod_loaded", "modid": "mekanism" }
+      ],
+      "item": "mekanism:osmium_ore",
+      "amount": 1,
+      "probability": 0.12
+    }
+  ]
+}

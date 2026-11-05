@@ -1,0 +1,25 @@
+{
+  "values": [
+    "sm_compat:ore/poor_wolframite/granite",
+    "sm_compat:ore/poor_wolframite/diorite",
+    "sm_compat:ore/poor_wolframite/gabbro",
+    "sm_compat:ore/poor_wolframite/shale",
+    "sm_compat:ore/poor_wolframite/claystone",
+    "sm_compat:ore/poor_wolframite/limestone",
+    "sm_compat:ore/poor_wolframite/conglomerate",
+    "sm_compat:ore/poor_wolframite/dolomite",
+    "sm_compat:ore/poor_wolframite/chert",
+    "sm_compat:ore/poor_wolframite/chalk",
+    "sm_compat:ore/poor_wolframite/tuff",
+    "sm_compat:ore/poor_wolframite/rhyolite",
+    "sm_compat:ore/poor_wolframite/basalt",
+    "sm_compat:ore/poor_wolframite/andesite",
+    "sm_compat:ore/poor_wolframite/dacite",
+    "sm_compat:ore/poor_wolframite/quartzite",
+    "sm_compat:ore/poor_wolframite/slate",
+    "sm_compat:ore/poor_wolframite/phyllite",
+    "sm_compat:ore/poor_wolframite/schist",
+    "sm_compat:ore/poor_wolframite/gneiss",
+    "sm_compat:ore/poor_wolframite/marble"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "modern_industrialization",
+  "ingredients": [
+    {
+      "item": "tfcorewashing:briquet_cassiterite"
+    },
+    {
+      "item": "tfcorewashing:pellet_cassiterite"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "modern_industrialization:tin_dust"
+  }
+}

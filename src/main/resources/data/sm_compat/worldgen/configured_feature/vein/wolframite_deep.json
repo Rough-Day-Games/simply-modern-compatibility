@@ -1,0 +1,43 @@
+{
+  "type": "tfc:cluster_vein",
+  "config": {
+    "rarity": 20,
+    "density": 0.75,
+    "min_y": -40,
+    "max_y": 10,
+    "size": 40,
+    "random_name": "wolframite_deep",
+    "blocks": [
+      {
+        "replace": [
+          "tfc:rock/raw/granite"
+        ],
+        "with": [
+          {
+            "weight": 25,
+            "block": "sm_compat:ore/poor_wolframite/granite"
+          },
+          {
+            "weight": 45,
+            "block": "sm_compat:ore/normal_wolframite/granite"
+          },
+          {
+            "weight": 30,
+            "block": "sm_compat:ore/rich_wolframite/granite"
+          }
+        ]
+      }
+    ],
+    "indicator": {
+      "rarity": 1,
+      "depth": 10,
+      "underground_rarity": 15,
+      "underground_count": 20,
+      "blocks": [
+        {
+          "block": "sm_compat:ore/small_wolframite"
+        }
+      ]
+    }
+  }
+}

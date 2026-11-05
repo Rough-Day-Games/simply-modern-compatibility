@@ -1,0 +1,17 @@
+{
+  "type": "modern_industrialization:compressor",
+  "duration": 100,
+  "eu": 2,
+  "item_inputs": [
+    {
+      "amount": 1,
+      "item": "tfc:metal/double_ingot/black_bronze"
+    }
+  ],
+  "item_outputs": [
+    {
+      "amount": 1,
+      "item": "tfc:metal/sheet/black_bronze"
+    }
+  ]
+}

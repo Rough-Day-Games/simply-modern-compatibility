@@ -1,0 +1,271 @@
+{
+  "type": "tfc:cluster_vein",
+  "config": {
+    "rarity": 80,
+    "density": 0.30,
+    "min_y": 20,
+    "max_y": 80,
+    "size": 30,
+    "random_name": "galena",
+    "blocks": [
+      {
+        "replace": [
+          "tfc:rock/raw/quartzite"
+        ],
+        "with": [
+          {
+            "weight": 30,
+            "block": "sm_compat:ore/poor_galena/quartzite"
+          },
+          {
+            "weight": 50,
+            "block": "sm_compat:ore/normal_galena/quartzite"
+          },
+          {
+            "weight": 20,
+            "block": "sm_compat:ore/rich_galena/quartzite"
+          }
+        ]
+      },
+      {
+        "replace": [
+          "tfc:rock/raw/slate"
+        ],
+        "with": [
+          {
+            "weight": 30,
+            "block": "sm_compat:ore/poor_galena/slate"
+          },
+          {
+            "weight": 50,
+            "block": "sm_compat:ore/normal_galena/slate"
+          },
+          {
+            "weight": 20,
+            "block": "sm_compat:ore/rich_galena/slate"
+          }
+        ]
+      },
+      {
+        "replace": [
+          "tfc:rock/raw/phyllite"
+        ],
+        "with": [
+          {
+            "weight": 30,
+            "block": "sm_compat:ore/poor_galena/phyllite"
+          },
+          {
+            "weight": 50,
+            "block": "sm_compat:ore/normal_galena/phyllite"
+          },
+          {
+            "weight": 20,
+            "block": "sm_compat:ore/rich_galena/phyllite"
+          }
+        ]
+      },
+      {
+        "replace": [
+          "tfc:rock/raw/schist"
+        ],
+        "with": [
+          {
+            "weight": 30,
+            "block": "sm_compat:ore/poor_galena/schist"
+          },
+          {
+            "weight": 50,
+            "block": "sm_compat:ore/normal_galena/schist"
+          },
+          {
+            "weight": 20,
+            "block": "sm_compat:ore/rich_galena/schist"
+          }
+        ]
+      },
+      {
+        "replace": [
+          "tfc:rock/raw/gneiss"
+        ],
+        "with": [
+          {
+            "weight": 30,
+            "block": "sm_compat:ore/poor_galena/gneiss"
+          },
+          {
+            "weight": 50,
+            "block": "sm_compat:ore/normal_galena/gneiss"
+          },
+          {
+            "weight": 20,
+            "block": "sm_compat:ore/rich_galena/gneiss"
+          }
+        ]
+      },
+      {
+        "replace": [
+          "tfc:rock/raw/marble"
+        ],
+        "with": [
+          {
+            "weight": 30,
+            "block": "sm_compat:ore/poor_galena/marble"
+          },
+          {
+            "weight": 50,
+            "block": "sm_compat:ore/normal_galena/marble"
+          },
+          {
+            "weight": 20,
+            "block": "sm_compat:ore/rich_galena/marble"
+          }
+        ]
+      },
+      {
+        "replace": [
+          "tfc:rock/raw/rhyolite"
+        ],
+        "with": [
+          {
+            "weight": 30,
+            "block": "sm_compat:ore/poor_galena/rhyolite"
+          },
+          {
+            "weight": 50,
+            "block": "sm_compat:ore/normal_galena/rhyolite"
+          },
+          {
+            "weight": 20,
+            "block": "sm_compat:ore/rich_galena/rhyolite"
+          }
+        ]
+      },
+      {
+        "replace": [
+          "tfc:rock/raw/basalt"
+        ],
+        "with": [
+          {
+            "weight": 30,
+            "block": "sm_compat:ore/poor_galena/basalt"
+          },
+          {
+            "weight": 50,
+            "block": "sm_compat:ore/normal_galena/basalt"
+          },
+          {
+            "weight": 20,
+            "block": "sm_compat:ore/rich_galena/basalt"
+          }
+        ]
+      },
+      {
+        "replace": [
+          "tfc:rock/raw/andesite"
+        ],
+        "with": [
+          {
+            "weight": 30,
+            "block": "sm_compat:ore/poor_galena/andesite"
+          },
+          {
+            "weight": 50,
+            "block": "sm_compat:ore/normal_galena/andesite"
+          },
+          {
+            "weight": 20,
+            "block": "sm_compat:ore/rich_galena/andesite"
+          }
+        ]
+      },
+      {
+        "replace": [
+          "tfc:rock/raw/dacite"
+        ],
+        "with": [
+          {
+            "weight": 30,
+            "block": "sm_compat:ore/poor_galena/dacite"
+          },
+          {
+            "weight": 50,
+            "block": "sm_compat:ore/normal_galena/dacite"
+          },
+          {
+            "weight": 20,
+            "block": "sm_compat:ore/rich_galena/dacite"
+          }
+        ]
+      },
+      {
+        "replace": [
+          "tfc:rock/raw/granite"
+        ],
+        "with": [
+          {
+            "weight": 30,
+            "block": "sm_compat:ore/poor_galena/granite"
+          },
+          {
+            "weight": 50,
+            "block": "sm_compat:ore/normal_galena/granite"
+          },
+          {
+            "weight": 20,
+            "block": "sm_compat:ore/rich_galena/granite"
+          }
+        ]
+      },
+      {
+        "replace": [
+          "tfc:rock/raw/diorite"
+        ],
+        "with": [
+          {
+            "weight": 30,
+            "block": "sm_compat:ore/poor_galena/diorite"
+          },
+          {
+            "weight": 50,
+            "block": "sm_compat:ore/normal_galena/diorite"
+          },
+          {
+            "weight": 20,
+            "block": "sm_compat:ore/rich_galena/diorite"
+          }
+        ]
+      },
+      {
+        "replace": [
+          "tfc:rock/raw/gabbro"
+        ],
+        "with": [
+          {
+            "weight": 30,
+            "block": "sm_compat:ore/poor_galena/gabbro"
+          },
+          {
+            "weight": 50,
+            "block": "sm_compat:ore/normal_galena/gabbro"
+          },
+          {
+            "weight": 20,
+            "block": "sm_compat:ore/rich_galena/gabbro"
+          }
+        ]
+      }
+    ],
+    "indicator": {
+      "rarity": 40,
+      "depth": 15,
+      "underground_rarity": 1,
+      "underground_count": 0,
+      "blocks": [
+        {
+          "block": "sm_compat:ore/small_galena"
+        }
+      ]
+    }
+  }
+}

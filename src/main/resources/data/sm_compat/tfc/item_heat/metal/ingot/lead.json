@@ -1,0 +1,10 @@
+{
+  "ingredient": [
+    {
+      "item": "modern_industrialization:lead_ingot"
+    }
+  ],
+  "heat_capacity": 7.692308,
+  "forging_temperature": 300,
+  "welding_temperature": 400
+}

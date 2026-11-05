@@ -1,0 +1,10 @@
+{
+  "type": "modern_industrialization:forge_hammer",
+  "ingredient": {
+    "tag": "c:ingots/black_bronze"
+  },
+  "result": {
+    "count": 1,
+    "id": "sm_compat:black_bronze_dust"
+  }
+}

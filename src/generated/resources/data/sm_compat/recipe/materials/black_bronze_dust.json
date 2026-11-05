@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "sm_compat",
+  "ingredients": [
+    {
+      "item": "modern_industrialization:copper_dust"
+    },
+    {
+      "item": "modern_industrialization:copper_dust"
+    },
+    {
+      "item": "modern_industrialization:gold_dust"
+    },
+    {
+      "item": "modern_industrialization:silver_dust"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "sm_compat:black_bronze_dust"
+  }
+}

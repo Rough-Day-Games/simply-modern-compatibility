@@ -1,0 +1,6 @@
+{
+  "ingredient": {
+    "item": "tfcorewashing:dirty_dust_bauxite"
+  },
+  "loot_table": "sm_compat:deposit/dirty_dust/bauxite"
+}

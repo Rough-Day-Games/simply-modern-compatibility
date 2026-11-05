@@ -1,0 +1,100 @@
+{
+  "type": "tfc:cluster_vein",
+  "config": {
+    "rarity": 25,
+    "density": 0.50,
+    "min_y": -30,
+    "max_y": 20,
+    "size": 65,
+    "random_name": "bauxite_deep",
+    "blocks": [
+      {
+        "replace": [
+          "tfc:rock/raw/granite"
+        ],
+        "with": [
+          {
+            "weight": 5,
+            "block": "sm_compat:ore/poor_bauxite/granite"
+          },
+          {
+            "weight": 70,
+            "block": "sm_compat:ore/normal_bauxite/granite"
+          },
+          {
+            "weight": 25,
+            "block": "sm_compat:ore/rich_bauxite/granite"
+          }
+        ]
+      },
+      {
+        "replace": [
+          "tfc:rock/raw/gneiss"
+        ],
+        "with": [
+          {
+            "weight": 5,
+            "block": "sm_compat:ore/poor_bauxite/gneiss"
+          },
+          {
+            "weight": 70,
+            "block": "sm_compat:ore/normal_bauxite/gneiss"
+          },
+          {
+            "weight": 25,
+            "block": "sm_compat:ore/rich_bauxite/gneiss"
+          }
+        ]
+      },
+      {
+        "replace": [
+          "tfc:rock/raw/basalt"
+        ],
+        "with": [
+          {
+            "weight": 5,
+            "block": "sm_compat:ore/poor_bauxite/basalt"
+          },
+          {
+            "weight": 70,
+            "block": "sm_compat:ore/normal_bauxite/basalt"
+          },
+          {
+            "weight": 25,
+            "block": "sm_compat:ore/rich_bauxite/basalt"
+          }
+        ]
+      },
+      {
+        "replace": [
+          "tfc:rock/raw/shale"
+        ],
+        "with": [
+          {
+            "weight": 5,
+            "block": "sm_compat:ore/poor_bauxite/shale"
+          },
+          {
+            "weight": 70,
+            "block": "sm_compat:ore/normal_bauxite/shale"
+          },
+          {
+            "weight": 25,
+            "block": "sm_compat:ore/rich_bauxite/shale"
+          }
+        ]
+      }
+    ],
+    "indicator": {
+      "rarity": 1,
+      "depth": 10,
+      "underground_rarity": 20,
+      "underground_count": 15,
+      "blocks": [
+        {
+          "block": "sm_compat:ore/small_bauxite"
+        }
+      ]
+    }
+  }
+}

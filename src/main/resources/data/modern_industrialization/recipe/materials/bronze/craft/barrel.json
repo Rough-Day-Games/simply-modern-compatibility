@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "tag": "tfc:sheets/any_bronze"
+    },
+    "b": {
+      "tag": "tfc:crates"
+    }
+  },
+  "pattern": [
+    "###",
+    "#b#",
+    "###"
+  ],
+  "result": {
+    "count": 1,
+    "id": "modern_industrialization:bronze_barrel"
+  }
+}
