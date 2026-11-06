@@ -11,10 +11,12 @@ import java.util.regex.Pattern;
 import static com.thethirdswan.sm_compat.setup.SmCompatItems.*;
 
 public class ModLanguageProvider extends LanguageProvider {
+    final Pattern pattern = Pattern.compile("^[A-Za-z]+");
+
     public ModLanguageProvider(PackOutput output, String locale) {
         super(output, SmCompat.MODID, locale);
     }
-    final Pattern pattern = Pattern.compile("^[A-Za-z]+");
+
     public static String paragraphNormalizer(String text, boolean isUppercase) {
         List<String> words = Arrays.asList(text.split("_"));
         List<String> normalizedWords = new java.util.ArrayList<>(List.of());
@@ -60,5 +62,21 @@ public class ModLanguageProvider extends LanguageProvider {
 
         add("item.sm_compat.sluice.dirty_dust", "§6Use sluices to cleanse dirty dusts.");
         add("item.sm_compat.sluice.rocky_chunk", "§6Use sluices to wash rocky chunks.");
+
+        add("block.sm_compat.fluid.metal.tungsten", "Molten Tungsten");
+        add("fluid.sm_compat.metal.tungsten", "Tungsten");
+        add("item.sm_compat.bucket.metal.tungsten", "Molten Tungsten Bucket");
+        add("block.sm_compat.fluid.metal.uranium", "Molten Uranium");
+        add("fluid.sm_compat.metal.uranium", "Uranium");
+        add("item.sm_compat.bucket.metal.uranium", "Molten Uranium Bucket");
+        add("block.sm_compat.fluid.metal.aluminum", "Molten Aluminum");
+        add("fluid.sm_compat.metal.aluminum", "Aluminum");
+        add("item.sm_compat.bucket.metal.aluminum", "Molten Aluminum Bucket");
+        add("block.sm_compat.fluid.metal.lead", "Molten Lead");
+        add("fluid.sm_compat.metal.lead", "Lead");
+        add("item.sm_compat.bucket.metal.lead", "Molten Lead Bucket");
+        add("block.sm_compat.fluid.metal.antimony", "Molten Antimony");
+        add("fluid.sm_compat.metal.antimony", "Antimony");
+        add("item.sm_compat.bucket.metal.antimony", "Molten Antimony Bucket");
     }
 }
