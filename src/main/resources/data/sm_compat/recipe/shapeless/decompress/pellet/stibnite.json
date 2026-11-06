@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "sm_compat",
+  "ingredients": [
+    {
+      "item": "sm_compat:briquet/stibnite"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "sm_compat:pellet/stibnite"
+  }
+}

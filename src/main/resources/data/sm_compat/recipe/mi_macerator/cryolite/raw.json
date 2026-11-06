@@ -1,0 +1,26 @@
+{
+	"type": "modern_industrialization:macerator",
+	"eu": 2,
+	"duration": 70,
+	"item_outputs": [
+		{
+			"item": "tfcorewashing:rocky_chunks_cryolite",
+			"amount": 7
+		},
+		{
+			"item": "tfcorewashing:dirty_pile_cryolite",
+			"amount": 1,
+			"probability": 0.1
+		}
+	],
+	"item_inputs": [
+		{
+			"item": "tfc:ore/cryolite",
+			"amount": 1
+		}
+	],
+	"_kubejs_changed_marker": {
+		"source": "server_scripts:mi_macerat-ore_datagen.js",
+		"line": 306
+	}
+}

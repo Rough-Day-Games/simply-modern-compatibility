@@ -1,0 +1,22 @@
+{
+	"type": "create:milling",
+	"results": [
+		{
+			"id": "sm_compat:dirty_dust/stibnite"
+		},
+		{
+			"id": "sm_compat:dirty_pile/stibnite",
+			"chance": 0.15
+		}
+	],
+	"ingredients": [
+		{
+			"item": "sm_compat:chunks/stibnite"
+		}
+	],
+	"processing_time": 100,
+	"_kubejs_changed_marker": {
+		"source": "server_scripts:mi_macerat-ore_datagen.js",
+		"line": 288
+	}
+}

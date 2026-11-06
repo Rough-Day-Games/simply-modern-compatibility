@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "tfcorewashing:pellet_galena"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "tfcorewashing:powder_galena"
+  }
+}

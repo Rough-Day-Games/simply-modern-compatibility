@@ -1,0 +1,41 @@
+{
+	"type": "create:sequenced_assembly",
+	"results": [
+		{
+			"id": "sm_compat:rocky_chunks/wolframite",
+			"count": 2
+		}
+	],
+	"ingredient": {
+		"item": "sm_compat:ore/small_wolframite"
+	},
+	"sequence": [
+		{
+			"type": "create:pressing",
+			"results": [
+				{
+					"id": "tfc:rock/loose/andesite",
+					"components": {
+						"tfc:heat": {}
+					}
+				}
+			],
+			"ingredients": [
+				{
+					"item": "tfc:rock/loose/andesite"
+				}
+			]
+		}
+	],
+	"transitional_item": {
+		"id": "tfc:rock/loose/andesite",
+		"components": {
+			"tfc:heat": {}
+		}
+	},
+	"loops": 4,
+	"_kubejs_changed_marker": {
+		"source": "server_scripts:mi_macerat-ore_datagen.js",
+		"line": 185
+	}
+}

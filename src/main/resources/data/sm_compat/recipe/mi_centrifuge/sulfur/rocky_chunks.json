@@ -1,0 +1,38 @@
+{
+	"type": "modern_industrialization:centrifuge",
+	"eu": 8,
+	"duration": 100,
+	"item_outputs": [
+		{
+			"item": "tfcorewashing:chunks_sulfur",
+			"amount": 1
+		},
+		{
+			"item": "tfc:rock/loose/andesite",
+			"amount": 1,
+			"components": {
+				"tfc:heat": {}
+			},
+			"probability": 0.6
+		},
+		{
+			"item": "tfc:rock/loose/dolomite",
+			"amount": 1,
+			"probability": 0.3
+		},
+		{
+			"item": "tfcorewashing:dirty_pile_sulfur",
+			"amount": 1
+		}
+	],
+	"item_inputs": [
+		{
+			"item": "tfcorewashing:rocky_chunks_sulfur",
+			"amount": 1
+		}
+	],
+	"_kubejs_changed_marker": {
+		"source": "server_scripts:mi_macerat-ore_datagen.js",
+		"line": 322
+	}
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "sm_compat",
+  "ingredients": [
+    {
+      "item": "modern_industrialization:antimony_dust"
+    }
+  ],
+  "result": {
+    "count": 20,
+    "id": "sm_compat:powder/stibnite"
+  }
+}

@@ -1,0 +1,33 @@
+{
+	"type": "modern_industrialization:centrifuge",
+	"eu": 8,
+	"duration": 100,
+	"item_outputs": [
+		{
+			"item": "tfcorewashing:galena_powder",
+			"amount": 1,
+			"components": {
+				"tfc:heat": {}
+			}
+		},
+		{
+			"item": "tfcorewashing:dirty_pile_galena",
+			"amount": 1,
+			"probability": 0.2
+		},
+		{
+			"item": "tfcorewashing:pile_black_sand",
+			"amount": 1
+		}
+	],
+	"item_inputs": [
+		{
+			"item": "tfcorewashing:dirty_dust_galena",
+			"amount": 1
+		}
+	],
+	"_kubejs_changed_marker": {
+		"source": "server_scripts:mi_macerat-ore_datagen.js",
+		"line": 277
+	}
+}

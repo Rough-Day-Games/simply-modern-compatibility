@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "sm_compat",
+  "ingredients": [
+    {
+      "item": "sm_compat:dirty_pile/wolframite"
+    },
+    {
+      "item": "sm_compat:dirty_pile/wolframite"
+    },
+    {
+      "item": "sm_compat:dirty_pile/wolframite"
+    },
+    {
+      "item": "sm_compat:dirty_pile/wolframite"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "sm_compat:dirty_dust/wolframite"
+  }
+}

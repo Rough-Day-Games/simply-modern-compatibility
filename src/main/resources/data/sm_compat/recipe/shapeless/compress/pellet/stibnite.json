@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "sm_compat",
+  "ingredients": [
+    {
+      "item": "sm_compat:powder/stibnite"
+    },
+    {
+      "item": "sm_compat:powder/stibnite"
+    },
+    {
+      "item": "sm_compat:powder/stibnite"
+    },
+    {
+      "item": "sm_compat:powder/stibnite"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "sm_compat:pellet/stibnite"
+  }
+}

@@ -1,0 +1,26 @@
+{
+	"type": "modern_industrialization:macerator",
+	"eu": 2,
+	"duration": 20,
+	"item_outputs": [
+		{
+			"item": "tfcorewashing:rocky_chunks_limonite",
+			"amount": 2
+		},
+		{
+			"item": "tfcorewashing:dirty_pile_limonite",
+			"amount": 1,
+			"probability": 0.1
+		}
+	],
+	"item_inputs": [
+		{
+			"item": "tfc:ore/small_limonite",
+			"amount": 1
+		}
+	],
+	"_kubejs_changed_marker": {
+		"source": "server_scripts:mi_macerat-ore_datagen.js",
+		"line": 76
+	}
+}
