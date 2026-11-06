@@ -5,7 +5,7 @@
   "item_inputs": [
     {
       "amount": 20,
-      "tag": "c:ores/clean_dusts/bauxite"
+      "item": "tfcorewashing:bauxite_powder"
     }
   ],
   "item_outputs": [
