@@ -1,0 +1,21 @@
+{
+  "type": "modern_industrialization:blast_furnace",
+  "eu": 16,
+  "duration": 400,
+
+  "item_inputs":[
+    {
+      "item": "modern_industrialization:carbon_dust",
+      "amount": 1
+    },
+    {
+      "tag": "c:briquet/iron",
+      "amount": 5
+    }
+  ],
+
+  "item_outputs": {
+    "item": "tfc:metal/ingot/pig_iron",
+    "amount": 4
+  }
+}

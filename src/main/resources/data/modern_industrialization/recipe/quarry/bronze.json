@@ -11,7 +11,7 @@
     {
       "item": "tfc:ore/rich_limonite",
       "amount": 1,
-      "probability": 0.4
+      "probability": 0.6
     },
     {
       "item": "tfc:ore/bituminous_coal",
@@ -26,7 +26,7 @@
     {
       "item": "tfc:ore/rich_native_copper",
       "amount": 1,
-      "probability": 0.2
+      "probability": 0.4
     },
     {
       "item": "tfc:ore/rich_cassiterite",
@@ -36,7 +36,12 @@
     {
       "item": "tfc:ore/rich_native_gold",
       "amount": 1,
-      "probability": 0.15
+      "probability": 0.2
+    },
+    {
+      "item": "tfc:ore/rich_native_silver",
+      "amount": 1,
+      "probability": 0.2
     },
     {
       "item": "tfc:ore/cinnabar",
@@ -46,7 +51,12 @@
     {
       "item": "tfc:ore/rich_sphalerite",
       "amount": 1,
-      "probability": 0.08
+      "probability": 0.2
+    },
+    {
+      "item": "tfc:ore/rich_bismuthinite",
+      "amount": 1,
+      "probability": 0.2
     },
     {
       "neoforge:conditions": [
