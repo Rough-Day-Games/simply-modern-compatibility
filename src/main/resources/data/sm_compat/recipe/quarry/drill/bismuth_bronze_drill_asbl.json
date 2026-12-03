@@ -11,7 +11,7 @@
       "item": "sm_compat:bismuth_bronze_drill_head"
     },
     "g" : {
-      "tag": "c:gears/iron"
+      "tag": "c:gears/wrought_iron"
     },
     "p" : {
       "tag" : "modern_industrialization:item_pipes"

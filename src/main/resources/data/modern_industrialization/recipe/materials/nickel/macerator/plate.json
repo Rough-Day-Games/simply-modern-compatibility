@@ -5,7 +5,7 @@
   "item_inputs": [
     {
       "amount": 1,
-      "tag": "c:plates/nickel"
+      "tag": "c:sheets/nickel"
     }
   ],
   "item_outputs": [

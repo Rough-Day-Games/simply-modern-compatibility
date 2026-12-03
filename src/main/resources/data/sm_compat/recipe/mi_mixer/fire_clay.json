@@ -1,0 +1,23 @@
+{
+  "type": "modern_industrialization:mixer",
+  "eu": 2,
+  "duration": 100,
+  "item_inputs": [
+    {
+      "item": "tfc:powder/kaolinite",
+      "amount": 2
+    },
+    {
+      "item": "tfc:powder/graphite",
+      "amount": 2
+    },
+    {
+      "item": "minecraft:clay",
+      "amount": 1
+    }
+  ],
+  "item_outputs": {
+    "item": "tfc:fire_clay",
+    "amount": 1
+  }
+}
